@@ -53,6 +53,3 @@ node index.js
 - O campo `number` original não é removido.
 - Por padrão, apenas cards abertos são processados.
 - Se o board não permitir ler custom fields, ele é ignorado.
-
-**Licença**
-ISC
